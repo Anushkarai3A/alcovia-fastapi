@@ -1,0 +1,6 @@
+target-version = "py310"
+
+[lint]
+# B008 (function call in parameter default): FastAPI requires Body(...)
+# to be written that way; it is the framework's canonical pattern.
+ignore = ["B008"]
